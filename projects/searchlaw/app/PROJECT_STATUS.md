@@ -151,8 +151,8 @@
 - **URL:** `https://xqmdyjjatkpmjzlqpffr.supabase.co`
 - **Anon Key:** ใน `.env` → `VITE_SUPABASE_ANON_KEY`
 - **Service Role Key:** ใน Edge Function secrets
-- **DB Password:** `YArGuvEjn6KuHvZh`
-- **Access Token:** `sbp_f352abc22f930932cb3adc3c0524029ac903e9ce`
+- **DB Password:** (ลบแล้ว — โปรเจกต์ถูกลบ)
+- **Access Token:** (ลบแล้ว — token ถูก revoke)
 
 ### OpenAI
 - **API Key:** ใน Supabase Secrets → `OPENAI_API_KEY`
